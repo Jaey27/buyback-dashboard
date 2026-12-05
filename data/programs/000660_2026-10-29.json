@@ -4,8 +4,8 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-05T08:40:30+09:00",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-06T08:40:32+09:00",
+  "as_of": "2026-12-06",
   "status": "active"
  },
  "program": {
@@ -555,7 +555,7 @@
   "pace_eta_short_session": null,
   "on_schedule_gap_pp": 27.8533,
   "elapsed_ratio": 0.42857142857142855,
-  "elapsed_ratio_calendar_asof_today": 0.4065934065934066,
+  "elapsed_ratio_calendar_asof_today": 0.4175824175824176,
   "exec_days": 27,
   "settled_days": 27,
   "last_settled_date": "2026-12-04",
