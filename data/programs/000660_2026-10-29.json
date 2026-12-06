@@ -4,8 +4,8 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-06T08:40:32+09:00",
-  "as_of": "2026-12-06",
+  "generated_at": "2026-12-07T08:40:31+09:00",
+  "as_of": "2026-12-07",
   "status": "active"
  },
  "program": {
@@ -510,10 +510,28 @@
    "amount_source": "kind_decl_snapshot",
    "cumulative": 10550000,
    "close": 1268000,
-   "volume": 5699709,
-   "share_of_volume": 0.12281328748537863,
+   "volume": 5719607,
+   "share_of_volume": 0.12238603106821849,
    "avg_vs_close": 0.05534173839567358,
    "provisional": false
+  },
+  {
+   "date": "2026-12-07",
+   "applied": 700000,
+   "applied_date": "2026-12-04",
+   "appliable_before": 4370000,
+   "filled": null,
+   "fill_rate": null,
+   "amount_krw": null,
+   "avg_price": null,
+   "amount_exact": null,
+   "amount_source": null,
+   "cumulative": 10550000,
+   "close": null,
+   "volume": null,
+   "share_of_volume": null,
+   "avg_vs_close": null,
+   "provisional": true
   }
  ],
  "derived": {
@@ -545,9 +563,9 @@
    "label": "기한 내 완료 가능",
    "reason": "여유 29거래일 (>= 임계 5거래일)"
   },
-  "provisional_applied": null,
-  "provisional_cumulative": null,
-  "provisional_ratio": null,
+  "provisional_applied": 700000,
+  "provisional_cumulative": 11250000,
+  "provisional_ratio": 0.7540214477211796,
   "fill_rate_avg": 1.0,
   "amount_headroom_krw": 1564572468874,
   "amount_headroom_pct": 7.8198,
@@ -555,7 +573,7 @@
   "pace_eta_short_session": null,
   "on_schedule_gap_pp": 27.8533,
   "elapsed_ratio": 0.42857142857142855,
-  "elapsed_ratio_calendar_asof_today": 0.4175824175824176,
+  "elapsed_ratio_calendar_asof_today": 0.42857142857142855,
   "exec_days": 27,
   "settled_days": 27,
   "last_settled_date": "2026-12-04",
@@ -563,5 +581,8 @@
   "kind_cum_qty": 10550000,
   "kind_cum_ratio_pct": 70.71
  },
- "warnings": []
+ "warnings": [
+  "2026-12-07: 체결수량 없음 — KIND 는 당일 체결분을 18시 이후 집계한다(신청 700,000주 는 이미 공시됨).",
+  "2026-12-07: 네이버 일봉 없음 — 장 마감(15:30 KST) 전이면 정상."
+ ]
 }
