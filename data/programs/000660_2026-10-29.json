@@ -4,7 +4,7 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-08T08:40:31+09:00",
+  "generated_at": "2026-12-08T18:30:31+09:00",
   "as_of": "2026-12-08",
   "status": "active"
  },
@@ -545,8 +545,8 @@
    "amount_exact": null,
    "amount_source": null,
    "cumulative": 11250000,
-   "close": null,
-   "volume": null,
+   "close": 1267000,
+   "volume": 3141828,
    "share_of_volume": null,
    "avg_vs_close": null,
    "provisional": true
@@ -600,7 +600,6 @@
   "kind_cum_ratio_pct": 75.4
  },
  "warnings": [
-  "2026-12-08: 체결수량 없음 — KIND 는 당일 체결분을 18시 이후 집계한다(신청 700,000주 는 이미 공시됨).",
-  "2026-12-08: 네이버 일봉 없음 — 장 마감(15:30 KST) 전이면 정상."
+  "2026-12-08: 체결수량 없음 — KIND 는 당일 체결분을 18시 이후 집계한다(신청 700,000주 는 이미 공시됨)."
  ]
 }
