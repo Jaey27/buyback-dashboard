@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:30:45+09:00",
+ "generated_at": "2026-12-11T19:30:33+09:00",
  "as_of": "2026-12-11",
  "sources": {
   "kind": "KIND 자기주식 취득/처분 (kind.krx.co.kr/corpgeneral/treasurystk.do) — decl(신고·체결금액누계) / appl(신청) / trd·trddetail(체결)",
@@ -130,7 +130,7 @@
     "name": "삼성전자",
     "isur_cd": "00593",
     "corp_code": "00126380",
-    "generated_at": "2026-12-11T18:30:43+09:00",
+    "generated_at": "2026-12-11T19:30:31+09:00",
     "as_of": "2026-12-11",
     "status": "ended",
     "season": 1
@@ -1348,7 +1348,7 @@
     "name": "SK하이닉스",
     "isur_cd": "00066",
     "corp_code": "00164779",
-    "generated_at": "2026-12-11T18:30:43+09:00",
+    "generated_at": "2026-12-11T19:30:31+09:00",
     "as_of": "2026-12-11",
     "status": "active",
     "season": 2
@@ -1944,8 +1944,8 @@
      "amount_exact": null,
      "amount_source": null,
      "cumulative": 13350000,
-     "close": 1171000,
-     "volume": 2884972,
+     "close": 1190000,
+     "volume": 2954347,
      "share_of_volume": null,
      "avg_vs_close": null,
      "provisional": true
