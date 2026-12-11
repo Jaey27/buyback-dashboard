@@ -4,8 +4,8 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-11T21:00:32+09:00",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-12T08:40:31+09:00",
+  "as_of": "2026-12-12",
   "status": "active"
  },
  "program": {
@@ -596,8 +596,8 @@
    "fill_rate": 1.0,
    "amount_krw": 825742180500,
    "avg_price": 1179632,
-   "amount_exact": false,
-   "amount_source": "estimated_hl2",
+   "amount_exact": true,
+   "amount_source": "kind_decl_snapshot",
    "cumulative": 14050000,
    "close": 1194000,
    "volume": 2985319,
@@ -645,7 +645,7 @@
   "pace_eta_short_session": null,
   "on_schedule_gap_pp": 43.3753,
   "elapsed_ratio": 0.5079365079365079,
-  "elapsed_ratio_calendar_asof_today": 0.4725274725274725,
+  "elapsed_ratio_calendar_asof_today": 0.4835164835164835,
   "exec_days": 32,
   "settled_days": 32,
   "last_settled_date": "2026-12-11",
@@ -653,7 +653,5 @@
   "kind_cum_qty": 14050000,
   "kind_cum_ratio_pct": 94.17
  },
- "warnings": [
-  "일별 체결금액 1일이 추정치다(amount_source='estimated_hl2'). KOSPI×직접취득은 KIND trddetail 체결금액이 구조적으로 공란이라 (고가+저가)/2 가중 배분 후 총액을 KIND 누계에 맞췄다. 일별 오차는 실측 대조 전이라 미상. 총액·누적평단은 정확."
- ]
+ "warnings": []
 }
