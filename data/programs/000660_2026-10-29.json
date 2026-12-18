@@ -4,7 +4,7 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-18T19:30:37+09:00",
+  "generated_at": "2026-12-18T21:00:34+09:00",
   "as_of": "2026-12-18",
   "status": "active"
  },
@@ -689,8 +689,8 @@
    "amount_exact": null,
    "amount_source": null,
    "cumulative": 16311851,
-   "close": 1225000,
-   "volume": 3044036,
+   "close": 1224000,
+   "volume": 3065934,
    "share_of_volume": null,
    "avg_vs_close": null,
    "provisional": true
