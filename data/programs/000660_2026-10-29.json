@@ -4,8 +4,8 @@
   "name": "SK하이닉스",
   "isur_cd": "00066",
   "corp_code": "00164779",
-  "generated_at": "2026-12-20T08:40:32+09:00",
-  "as_of": "2026-12-20",
+  "generated_at": "2026-12-21T08:40:35+09:00",
+  "as_of": "2026-12-21",
   "status": "active"
  },
  "program": {
@@ -690,7 +690,25 @@
    "amount_source": null,
    "cumulative": 16311851,
    "close": 1224000,
-   "volume": 3065934,
+   "volume": 3786235,
+   "share_of_volume": null,
+   "avg_vs_close": null,
+   "provisional": true
+  },
+  {
+   "date": "2026-12-21",
+   "applied": null,
+   "applied_date": null,
+   "appliable_before": null,
+   "filled": null,
+   "fill_rate": null,
+   "amount_krw": null,
+   "avg_price": null,
+   "amount_exact": null,
+   "amount_source": null,
+   "cumulative": 16311851,
+   "close": null,
+   "volume": null,
    "share_of_volume": null,
    "avg_vs_close": null,
    "provisional": true
@@ -735,7 +753,7 @@
   "pace_eta_short_session": null,
   "on_schedule_gap_pp": 44.4444,
   "elapsed_ratio": 0.5555555555555556,
-  "elapsed_ratio_calendar_asof_today": 0.5714285714285714,
+  "elapsed_ratio_calendar_asof_today": 0.5824175824175825,
   "exec_days": 35,
   "settled_days": 35,
   "last_settled_date": "2026-12-16",
@@ -746,6 +764,8 @@
  "warnings": [
   "2026-12-17: 체결·신청 데이터 모두 없음.",
   "2026-12-18: 체결·신청 데이터 모두 없음.",
+  "2026-12-21: 체결·신청 데이터 모두 없음.",
+  "2026-12-21: 네이버 일봉 없음 — 장 마감(15:30 KST) 전이면 정상.",
   "일별 체결금액 2일이 추정치다(amount_source='estimated_hl2'). KOSPI×직접취득은 KIND trddetail 체결금액이 구조적으로 공란이라 (고가+저가)/2 가중 배분 후 총액을 KIND 누계에 맞췄다. 일별 오차는 실측 대조 전이라 미상. 총액·누적평단은 정확."
  ]
 }
